@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TAESAN (김태산) — Official Artist Archive</title>
+  <meta name="description" content="활자의 온기를 품은 붐뱁. 동국대 문예창작학부 4학년이자 인디 힙합 뮤지션 김태산(TAESAN)의 공식 소개 페이지." />
+
+  <!-- Fonts: Noto Serif KR (Editorial/Literary), IBM Plex Mono (Archive/Tracklist), Pretendard (Korean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle 35mm Analog Grain Overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="TAESAN 홈으로">
+        <span class="brand-mark">TAESAN</span>
+        <span class="brand-sub">ARCHIVE / 2026</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
+        <a href="#profile">PROFILE</a>
+        <a href="#dual-life">DAY &amp; NIGHT</a>
+        <a href="#discography">DISCOGRAPHY</a>
+        <a href="#live">LIVE</a>
+        <a href="#notes">NOTES</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-audio-pill" id="headerAudioBtn" aria-label="로파이 비트 미리듣기 토글">
+          <span class="eq-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="audio-pill-label">LO-FI PREVIEW</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 01. HERO SECTION -->
+    <section class="hero">
+      <div class="hero-media">
+        <img
+          src="assets/images/img_01_hero.jpg"
+          alt="서울 마포구 야경을 배경으로 서 있는 뮤지션 김태산(TAESAN)"
+          class="hero-img"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-meta mono reveal">
+          <span class="status-dot"></span>
+          <span>PAPER MILL RECORDS // NIGHT SHIFT CREW — SEOUL, KR</span>
+        </div>
+
+        <h1 class="hero-title serif reveal">
+          TAESAN
+          <span class="hero-korean">김태산</span>
+        </h1>
+
+        <p class="hero-tagline reveal">
+          24세 · 180cm · 동국대학교 국어국문·문예창작학부 4학년 × 인디 힙합 뮤지션
+        </p>
+
+        <blockquote class="hero-quote serif reveal">
+          “학점은 B+인데, 벌스는 A+ 맞으려고 밤샜어.”
+          <cite class="mono">— 선공개 싱글 〈공강 시간표〉 (2026) 가사 중</cite>
+        </blockquote>
+
+        <div class="hero-cta reveal">
+          <button type="button" class="btn btn-primary" data-play-album="timetable">
+            <span class="btn-icon">▶</span>
+            최신 싱글 미리듣기
+          </button>
+          <a href="#profile" class="btn btn-ghost">인물 프로필 보기</a>
+        </div>
+      </div>
+
+      <div class="hero-footer mono">
+        <div class="container hero-footer-inner">
+          <span>35MM / CINESTILL 800T — MAPO-GU ROOFTOP</span>
+          <a href="#profile" class="scroll-cue">SCROLL DOWN ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. PROFILE & IDENTITY SECTION (Warm Paper Editorial) -->
+    <section class="section section-paper" id="profile">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">01 / IDENTITY &amp; PROFILE</span>
+          <h2 class="section-title serif">활자의 온기를 품은 붐뱁,<br />20대의 새벽을 기록하는 대학생 래퍼</h2>
+        </div>
+
+        <div class="profile-grid">
+          <!-- Left: Editorial Portrait + Identity Sheet Trigger -->
+          <div class="profile-visual reveal">
+            <figure class="film-frame">
+              <div class="film-frame-top mono">
+                <span>KODAK PORTRA 400</span>
+                <span>FRAME 02A</span>
+              </div>
+              <img
+                src="assets/images/img_02_profile.jpg"
+                alt="연남동 카페 창가에서 필름 카메라를 들고 있는 김태산의 프로필 사진"
+                loading="lazy"
+              />
+              <figcaption class="film-frame-bottom mono">
+                <span>YEONNAM-DONG, SEOUL</span>
+                <span>NIKON FM2 / 50MM</span>
+              </figcaption>
+            </figure>
+
+            <button type="button" class="btn-sheet-trigger mono" id="openIdentitySheet">
+              <span>[ID-00] 3각도 아이덴티티 시트 보기</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <!-- Right: Bio + Namuwiki Fact Sheet + Interactive Story Tabs -->
+          <div class="profile-info">
+            <p class="lead-copy reveal">
+              화려한 플렉스(Flex)보다 밤샘 과제, 자취방 월세, 새벽 2호선 창밖의 불빛을 시적으로
+              옮겨 적는 힙합 뮤지션이자 프로듀서. 문예창작 전공자 특유의 정교한 한국어 워드플레이와
+              180cm 체구에서 나오는 담담한 중저음 붐뱁 랩으로 언더그라운드 씬과 대학가에서 두터운
+              마니아층을 쌓아 올렸다.
+            </p>
+
+            <!-- Namuwiki-style Fact Table -->
+            <div class="fact-sheet reveal">
+              <div class="fact-sheet-header mono">
+                <span>ARTIST FACT SHEET</span>
+                <span>LAST UPDATED 2026.12</span>
+              </div>
+              <dl class="fact-grid">
+                <div class="fact-item">
+                  <dt class="mono">본명</dt>
+                  <dd>김태산 (金泰山 / Kim Tae-san)</dd>
+                </div>
+                <div class="fact-item">
+                  <dt class="mono">출생</dt>
+                  <dd>2002.05.14 (만 24세) · 인천광역시 남동구</dd>
+                </div>
+                <div class="fact-item">
+                  <dt class="mono">신체</dt>
+                  <dd>180cm · 73kg · O형 · 275mm</dd>
+                </div>
+                <div class="fact-item">
+                  <dt class="mono">학력</dt>
+                  <dd>동국대학교 국어국문·문예창작학부 (21학번 재학)</dd>
+                </div>
+                <div class="fact-item">
+                  <dt class="mono">소속 / 크루</dt>
+                  <dd>Paper Mill Records · NIGHT SHIFT</dd>
+                </div>
+                <div class="fact-item">
+                  <dt class="mono">병역</dt>
+                  <dd>육군 제3보병사단 병장 만기전역 (22.07~24.01)</dd>
+                </div>
+                <div class="fact-item">
+                  <dt class="mono">장르 / DAW</dt>
+                  <dd>재즈 랩 · 붐뱁 · 로파이 힙합 / Ableton Live</dd>
+                </div>
+                <div class="fact-item">
+                  <dt class="mono">MBTI / 별명</dt>
+                  <dd>ENTP · 탱산, 문창과 붐뱁좌, 공강 래퍼, 김교수</dd>
+                </div>
+              </dl>
+            </div>
+
+            <!-- Interactive Biography & Style Tabs -->
+            <div class="bio-tabs reveal">
+              <div class="tab-buttons mono" role="tablist" aria-label="활동 연대기 및 음악적 특징">
+                <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="pre-debut">데뷔 전</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="milestones">2021–2023</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="present">2024–현재</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="style">음악적 특징</button>
+              </div>
+
+              <div class="tab-panels">
+                <div class="tab-panel is-active" id="tab-pre-debut" role="tabpanel">
+                  <h3 class="serif">야자 시간에 압수당한 가사 노트</h3>
+                  <p>
+                    중학교 2학년 때 우연히 접한 에픽하이 《Map the Soul》과 빈지노 《24:26》을 계기로
+                    힙합에 빠졌다. 고교 야간자율학습 시간에 문제집 여백에 가사를 빼곡히 쓰다 담임교사에게
+                    압수당했는데, 가사를 읽은 교사가 “시적 허용이 과하지만 운율이 괜찮다”며 국어국문학과
+                    진학을 권유한 일화가 유명하다.
+                  </p>
+                </div>
+                <div class="tab-panel" id="tab-milestones" role="tabpanel">
+                  <h3 class="serif">기숙사 USB 마이크와 4권의 철원 노트</h3>
+                  <p>
+                    2021년 대학 입학 직후 교내 흑인음악 동아리에서 활동을 시작해, 15만 원짜리 USB 마이크로
+                    녹음한 믹스테이프 《Concrete Dormitory》를 사운드클라우드에 공개했다. 이후 철원
+                    백골부대 복무 중 연등 시간마다 120페이지짜리 수첩 4권을 가사로 채웠으며, 현재 발매곡의
+                    대부분이 이 ‘철원 노트’ 초안에서 출발했다.
+                  </p>
+                </div>
+                <div class="tab-panel" id="tab-present" role="tabpanel">
+                  <h3 class="serif">〈2호선 막차〉 역주행과 인디 씬의 주목</h3>
+                  <p>
+                    2024년 복학 후 동기들과 크루 NIGHT SHIFT를 결성하고 첫 공식 싱글 〈2호선 막차〉를
+                    발매했다. 20대 청춘의 공감을 얻으며 멜론 인디 차트 10위권에 진입했고, 2025년 인디 레이블
+                    페이퍼 밀 레코즈에 합류해 EP 《중간고사》를 발표했다. 현재 4학년 졸업 논문과 정규 1집을
+                    병행하고 있다.
+                  </p>
+                </div>
+                <div class="tab-panel" id="tab-style" role="tabpanel">
+                  <h3 class="serif">국어 모의고사 지문 같은 가사 × 중고 LP 붐뱁</h3>
+                  <p>
+                    영어 가사 비중을 줄이고 고유어와 한자어의 동음이의어를 엮는 워드플레이가 강점이다.
+                    대화하듯 담담히 읊조리다 클라이맥스에서 호흡을 몰아치는 완급 조절이 돋보이며, 동묘·을지로에서
+                    직접 디깅한 70~80년대 한국 가요와 재즈 피아노 LP 샘플을 찹(Chop)해 직접 비트를 만든다.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. DAY & NIGHT (DUAL LIFE SECTION) -->
+    <section class="section section-dark" id="dual-life">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <span class="section-index mono">02 / DUAL LIFE</span>
+            <h2 class="section-title serif">낮의 강의실과 밤의 망원동 사이</h2>
+          </div>
+          <p class="section-desc">
+            오후 2시엔 은행나무 아래에서 시집을 펼치는 4학년 문창과 학생으로,<br />
+            새벽 3시엔 중고 LP 샘플을 자르는 프로듀서로 살아가는 두 개의 시간표.
+          </p>
+        </div>
+
+        <div class="dual-grid">
+          <!-- DAY CARD -->
+          <article class="dual-card reveal">
+            <div class="dual-media">
+              <img
+                src="assets/images/img_03_campus_day.jpg"
+                alt="늦가을 대학 캠퍼스 돌계단에서 아이스 아메리카노를 옆에 두고 가사를 적는 김태산"
+                loading="lazy"
+              />
+              <span class="dual-badge mono">DAY · 14:20 PM</span>
+            </div>
+            <div class="dual-body">
+              <div class="dual-kicker mono">STUDENT / DONGGUK UNIV.</div>
+              <h3 class="serif">전공 평점 3.8 후반, 공강 시간의 기록자</h3>
+              <p>
+                “가사 쓰면서 과제도 같이 해결한다”며 휴학 없이 4학년까지 성실히 캠퍼스를 지킨다.
+                계절을 가리지 않고 벤티 사이즈 아이스 아메리카노를 옆에 둔 채 공강마다 노천극장 계단에
+                앉아 문장을 다듬는다.
+              </p>
+              <ul class="dual-tags mono">
+                <li>#문예창작학부 21학번</li>
+                <li>#극강의 아아 중독자</li>
+                <li>#백팩 메고 축제 출근</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- NIGHT CARD -->
+          <article class="dual-card reveal">
+            <div class="dual-media">
+              <img
+                src="assets/images/img_04_studio_night.jpg"
+                alt="새벽 망원동 자취방 작업실에서 헤드폰을 쓰고 비트를 제작하는 TAESAN"
+                loading="lazy"
+              />
+              <span class="dual-badge dual-badge-amber mono">NIGHT · 03:15 AM</span>
+            </div>
+            <div class="dual-body">
+              <div class="dual-kicker mono">PRODUCER / MANGWON STUDIO</div>
+              <h3 class="serif">스탠드 불빛 하나, 자취방 6평의 사운드</h3>
+              <p>
+                밤이 되면 망원동 자취방 책상은 작은 스튜디오로 바뀐다. 벽면에 빼곡히 붙여 둔 가사지와
+                중고 LP 더미 사이에서 Ableton Live를 켜고, 그날 낮에 적어 둔 문장 위에 묵직한 붐뱁
+                드럼을 얹는다.
+              </p>
+              <ul class="dual-tags mono">
+                <li>#Ableton Live</li>
+                <li>#동묘 을지로 LP 디깅</li>
+                <li>#철원 노트 4권</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. DISCOGRAPHY SECTION -->
+    <section class="section section-darker" id="discography">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <span class="section-index mono">03 / DISCOGRAPHY</span>
+            <h2 class="section-title serif">대표 음반 &amp; 가사 아카이브</h2>
+          </div>
+          <p class="section-desc">
+            앨범 재킷을 클릭하면 트랙리스트, 대표 가사 발췌,<br />
+            그리고 곡의 무드를 담은 로파이 비트 프리뷰를 감상할 수 있습니다.
+          </p>
+        </div>
+
+        <!-- Featured 3 Covers Grid -->
+        <div class="album-grid">
+          <!-- Album 1 -->
+          <article class="album-card reveal" data-album="line2" tabindex="0" role="button" aria-label="2호선 막차 앨범 상세 보기">
+            <div class="album-cover-wrap">
+              <div class="vinyl-disc" aria-hidden="true"></div>
+              <img
+                src="assets/images/img_06a_album_line2.jpg"
+                alt="디지털 싱글 2호선 막차 앨범 커버"
+                class="album-cover"
+                loading="lazy"
+              />
+              <span class="album-play-hint mono">DETAIL &amp; PREVIEW ↗</span>
+            </div>
+            <div class="album-meta">
+              <span class="mono album-type">DIGITAL SINGLE · 2024.06.21</span>
+              <h3 class="serif">《2호선 막차》</h3>
+              <p>비 오는 밤 한강 철교를 건너는 막차 창밖의 고독을 담은 공식 데뷔 히트곡.</p>
+            </div>
+          </article>
+
+          <!-- Album 2 -->
+          <article class="album-card reveal" data-album="midterm" tabindex="0" role="button" aria-label="중간고사 EP 상세 보기">
+            <div class="album-cover-wrap">
+              <div class="vinyl-disc" aria-hidden="true"></div>
+              <img
+                src="assets/images/img_06b_album_midterm.jpg"
+                alt="첫 번째 EP 중간고사 앨범 커버"
+                class="album-cover"
+                loading="lazy"
+              />
+              <span class="album-play-hint mono">DETAIL &amp; PREVIEW ↗</span>
+            </div>
+            <div class="album-meta">
+              <span class="mono album-type">1ST EP · 2025.04.28</span>
+              <h3 class="serif">《중간고사》</h3>
+              <p>레이블 합류 후 첫 피지컬 음반. 타이틀곡 〈벼락치기 (All-Nighter)〉 수록.</p>
+            </div>
+          </article>
+
+          <!-- Album 3 -->
+          <article class="album-card reveal" data-album="timetable" tabindex="0" role="button" aria-label="공강 시간표 싱글 상세 보기">
+            <div class="album-cover-wrap">
+              <div class="vinyl-disc" aria-hidden="true"></div>
+              <img
+                src="assets/images/img_06c_album_timetable.jpg"
+                alt="디지털 싱글 공강 시간표 앨범 커버"
+                class="album-cover"
+                loading="lazy"
+              />
+              <span class="album-play-hint mono">DETAIL &amp; PREVIEW ↗</span>
+            </div>
+            <div class="album-meta">
+              <span class="mono album-type">DIGITAL SINGLE · 2026.05.14</span>
+              <h3 class="serif">《공강 시간표》</h3>
+              <p>본인 생일 기념 발매이자 정규 1집 선공개곡. 오후 햇살 같은 재즈 붐뱁.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Complete Archive Table -->
+        <div class="archive-table-wrap reveal">
+          <div class="archive-table-head mono">
+            <span>COMPLETE RELEASE LOG (2021 — 2026)</span>
+            <span>6 RELEASES</span>
+          </div>
+          <div class="archive-list">
+            <div class="archive-row">
+              <span class="mono archive-year">2026.05.14</span>
+              <span class="archive-title serif">《공강 시간표》</span>
+              <span class="mono archive-format">Single</span>
+              <span class="archive-note">정규 1집 선공개 · 생일 기념 발매</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">2025.10.09</span>
+              <span class="archive-title serif">《NIGHT SHIFT VOL.1》</span>
+              <span class="mono archive-format">Compilation</span>
+              <span class="archive-note">크루 합작 앨범 · 〈새벽 3시 연남동〉</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">2025.04.28</span>
+              <span class="archive-title serif">《중간고사》</span>
+              <span class="mono archive-format">1st EP</span>
+              <span class="archive-note">Paper Mill Records 첫 피지컬 음반</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">2024.11.15</span>
+              <span class="archive-title serif">《겨울 학기》</span>
+              <span class="mono archive-format">Single</span>
+              <span class="archive-note">〈패딩 주머니 속 영수증〉 (Feat. 서연)</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">2024.06.21</span>
+              <span class="archive-title serif">《2호선 막차》</span>
+              <span class="mono archive-format">Single</span>
+              <span class="archive-note">공식 데뷔곡 · 멜론 인디 차트 TOP 10</span>
+            </div>
+            <div class="archive-row">
+              <span class="mono archive-year">2021.11.03</span>
+              <span class="archive-title serif">《Concrete Dormitory》</span>
+              <span class="mono archive-format">Mixtape</span>
+              <span class="archive-note">SoundCloud 무료 배포 · 〈통금 10분 전〉</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. LIVE & STAGE SECTION -->
+    <section class="section section-live" id="live">
+      <div class="live-banner reveal">
+        <img
+          src="assets/images/img_05_live_concert.jpg"
+          alt="홍대 인디 라이브 클럽 무대에서 마이크를 쥐고 랩을 하는 김태산"
+          loading="lazy"
+        />
+        <div class="live-scrim" aria-hidden="true"></div>
+        <div class="container live-overlay">
+          <span class="section-index mono">04 / LIVE &amp; STAGE</span>
+          <h2 class="serif">“방금 4교시 끝나고 뛰어왔습니다.”</h2>
+          <p>
+            평소의 차분한 선배 모드는 마이크를 잡는 순간 사라진다. 합정·홍대의 소극장 클럽부터
+            대학 축제 무대까지, 관객과 숨결을 나누는 라이브 현장.
+          </p>
+        </div>
+      </div>
+
+      <div class="container live-details">
+        <div class="live-highlights reveal">
+          <div class="highlight-card">
+            <span class="mono highlight-num">850K+</span>
+            <h3 class="serif">〈마이크 스웨거〉 루키 특집</h3>
+            <p>2025년 원테이크 프리스타일과 자작곡 라이브 영상이 입소문을 타며 85만 뷰 돌파.</p>
+          </div>
+          <div class="highlight-card">
+            <span class="mono highlight-num">MONTHLY</span>
+            <h3 class="serif">홍대 인디 클럽 정기 무대</h3>
+            <p>벨로주, 스트레인지 프룻 등 소규모 라이브 클럽에서 월 1~2회 라이브 세션 진행.</p>
+          </div>
+          <div class="highlight-card">
+            <span class="mono highlight-num">CAMPUS</span>
+            <h3 class="serif">대학 축제 섭외 1순위 루키</h3>
+            <p>실제로 백팩을 메고 무대에 올라 “4교시 끝나고 왔다”고 멘트한 직캠이 큰 화제.</p>
+          </div>
+        </div>
+
+        <div class="schedule-box reveal">
+          <div class="schedule-head mono">
+            <span>UPCOMING SCHEDULE // 2026 WINTER — 2027 SPRING</span>
+            <span>SEOUL</span>
+          </div>
+          <ul class="schedule-list">
+            <li>
+              <span class="mono sch-date">2026.12.19 (SAT)</span>
+              <span class="sch-event serif">연말 소극장 단독 공연 〈기말고사 끝〉</span>
+              <span class="mono sch-venue">홍대 벨로주</span>
+              <span class="mono sch-status soldout">SOLD OUT</span>
+            </li>
+            <li>
+              <span class="mono sch-date">2027.01.23 (SAT)</span>
+              <span class="sch-event serif">NIGHT SHIFT CREW SHOWCASE VOL.2</span>
+              <span class="mono sch-venue">무신사 개러지</span>
+              <span class="mono sch-status open">TICKETS OPEN</span>
+            </li>
+            <li>
+              <span class="mono sch-date">2027.03 (TBA)</span>
+              <span class="sch-event serif">정규 1집 발매 기념 리스닝 세션</span>
+              <span class="mono sch-venue">망원동 페이퍼 밀 라운지</span>
+              <span class="mono sch-status soon">COMING SOON</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. FIELD NOTES / 여담 SECTION (Warm Paper Cream) -->
+    <section class="section section-paper" id="notes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">05 / FIELD NOTES &amp; TRIVIA</span>
+          <h2 class="section-title serif">김태산을 설명하는 사소한 각주들</h2>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card reveal">
+            <span class="note-num mono">NOTE 01</span>
+            <h3 class="serif">한겨울에도 ‘벤티 아아’</h3>
+            <p>
+              작업실 책상 위엔 늘 벤티 사이즈 아이스 아메리카노 텀블러가 자리한다. 인스타그램 스토리의
+              40%는 커피 사진과 빈 워드(Word) 문서 화면이다.
+            </p>
+          </article>
+
+          <article class="note-card reveal">
+            <span class="note-num mono">NOTE 02</span>
+            <h3 class="serif">취하면 등판하는 ‘김교수’</h3>
+            <p>
+              주량은 소주 1병 반. 술이 오르면 옆 사람에게 한국 근대시와 90년대 미국 동부 힙합의
+              유사성에 대해 1시간 동안 강의를 시작한다고 크루원들이 폭로했다.
+            </p>
+          </article>
+
+          <article class="note-card reveal">
+            <span class="note-num mono">NOTE 03</span>
+            <h3 class="serif">니콘 FM2 &amp; 심야 한강 러닝</h3>
+            <p>
+              쉬는 날엔 필름 카메라를 들고 연남·망원 골목을 걷는다. 밤에는 망원 한강공원을 달리며
+              자신이 만든 데모 비트를 듣고 가사를 구상한다.
+            </p>
+          </article>
+
+          <article class="note-card reveal">
+            <span class="note-num mono">NOTE 04</span>
+            <h3 class="serif">“훈연 향 계란말이” 사건</h3>
+            <p>
+              자취 3년 차 요리 자신감을 뽐내며 찍은 브이로그에서 계란말이를 새까맣게 태워 먹고
+              “이건 일부러 훈연 향을 입힌 것”이라고 우겨 팬들의 놀림감이 되었다.
+            </p>
+          </article>
+
+          <article class="note-card reveal">
+            <span class="note-num mono">NOTE 05</span>
+            <h3 class="serif">반려견 ‘로파이’와 산책</h3>
+            <p>
+              인천 본가에 사는 웰시코기 ‘로파이(Lo-Fi)’의 찐팬. 시험 기간이 끝나면 본가에 내려가
+              로파이와 산책하는 영상을 올리는 것이 팬들 사이의 소소한 힐링 콘텐츠다.
+            </p>
+          </article>
+
+          <article class="note-card note-card-quote reveal">
+            <span class="note-num mono">MOTTO</span>
+            <blockquote class="serif">
+              “이름값(泰山)은 못 해도,<br />내 방 평수만큼은 꽉 채우고 살자.”
+            </blockquote>
+            <span class="mono note-sign">— KIM TAESAN</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo serif">TAESAN</div>
+        <p class="footer-sub">
+          Kim Tae-san · Independent Hip-Hop Musician &amp; Writer<br />
+          Paper Mill Records / NIGHT SHIFT Crew · Seoul, South Korea
+        </p>
+      </div>
+
+      <div class="footer-links mono">
+        <div class="footer-col">
+          <span class="footer-col-title">CHANNELS</span>
+          <a href="#top" onclick="return false;" title="가상 인물 공식 계정">Instagram @taesan.zip</a>
+          <a href="#top" onclick="return false;" title="가상 인물 공식 계정">SoundCloud / taesan_ns</a>
+          <a href="#top" onclick="return false;" title="가상 인물 공식 계정">YouTube / TAESAN OFFICIAL</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">BOOKING &amp; PRESS</span>
+          <span>booking@papermill-records.kr</span>
+          <span>Mangwon-dong, Mapo-gu, Seoul</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom mono">
+      <span>© 2026 TAESAN (FICTIONAL CHARACTER ARCHIVE). ALL VISUALS GENERATED FOR PORTFOLIO.</span>
+      <a href="#top" class="back-to-top">TOP ↑</a>
+    </div>
+  </footer>
+
+  <!-- ALBUM DETAIL MODAL -->
+  <div class="modal-backdrop" id="albumModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalAlbumTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close mono" id="closeAlbumModal" aria-label="닫기">CLOSE [ESC]</button>
+      <div class="modal-body">
+        <div class="modal-artwork">
+          <img id="modalAlbumImg" src="" alt="" />
+          <div class="modal-audio-box">
+            <button type="button" class="btn btn-primary btn-full" id="modalPlayBtn">
+              <span class="btn-icon">▶</span>
+              <span id="modalPlayLabel">로파이 비트 미리듣기</span>
+            </button>
+            <p class="mono modal-audio-note">* 브라우저 내장 신스(Web Audio API)로 구현한 무드 프리뷰</p>
+          </div>
+        </div>
+        <div class="modal-content">
+          <span class="mono modal-type" id="modalAlbumType"></span>
+          <h3 class="serif modal-title" id="modalAlbumTitle"></h3>
+          <p class="modal-desc" id="modalAlbumDesc"></p>
+
+          <div class="modal-section">
+            <h4 class="mono">TRACKLIST</h4>
+            <ol class="tracklist" id="modalTracklist"></ol>
+          </div>
+
+          <div class="modal-section">
+            <h4 class="mono">LYRIC EXCERPT</h4>
+            <blockquote class="modal-lyric serif" id="modalLyric"></blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- IDENTITY SHEET LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="identityModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="identityModalTitle">
+    <div class="modal-dialog modal-dialog-wide">
+      <button type="button" class="modal-close mono" id="closeIdentityModal" aria-label="닫기">CLOSE [ESC]</button>
+      <div class="identity-modal-inner">
+        <div class="identity-modal-head">
+          <span class="mono">CHARACTER VISUAL BIBLE // [ID-00]</span>
+          <h3 class="serif" id="identityModalTitle">김태산 (TAESAN) 3각도 아이덴티티 기준 시트</h3>
+        </div>
+        <img
+          src="assets/images/id_00_identity_ref.jpg"
+          alt="김태산 정면, 반측면, 측면 3각도 아이덴티티 기준 시트"
+          class="identity-sheet-img"
+        />
+        <p class="mono identity-caption">
+          24세 · 180cm · 무광 블랙 뿔테 안경 · 내추럴 흑발 텍스처 컷 · 왼쪽 광대 아래 작은 점 · 35mm Kodak Portra 400 톤
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING MINI LO-FI PLAYER -->
+  <aside class="mini-player" id="miniPlayer" aria-live="polite" hidden>
+    <div class="mini-player-inner">
+      <img src="assets/images/img_06c_album_timetable.jpg" alt="" class="mini-cover" id="miniCover" />
+      <div class="mini-meta">
+        <span class="mono mini-label">LO-FI BEAT PREVIEW</span>
+        <strong class="serif mini-title" id="miniTitle">공강 시간표 (Prod. TAESAN)</strong>
+      </div>
+      <div class="mini-controls">
+        <button type="button" class="mini-btn mono" id="miniPrevBtn" aria-label="이전 트랙">⏮</button>
+        <button type="button" class="mini-btn mini-btn-play mono" id="miniPlayPauseBtn" aria-label="재생 또는 일시정지">❚❚</button>
+        <button type="button" class="mini-btn mono" id="miniNextBtn" aria-label="다음 트랙">⏭</button>
+        <button type="button" class="mini-btn mini-btn-close mono" id="miniCloseBtn" aria-label="플레이어 닫기">✕</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
